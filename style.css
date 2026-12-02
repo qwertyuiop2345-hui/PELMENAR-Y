@@ -63,7 +63,7 @@ body {
   content: "";
   position: absolute;
   inset: 3px;
-  background: black;
+  background: #8FA28A;
   border-radius: 47px;
   z-index: -1;
   filter: blur(5px);
@@ -248,22 +248,23 @@ body {
 
 .product-grid {
     display: grid;
-    grid-template-columns: repeat(4, 105px);
+    grid-template-columns: repeat(4, 180px);
     justify-content: space-between;
     row-gap: 48px;
 }
 
 .card {
-    width: 105px;
-    height: 105px;
+    width: 180px;
+    height: 180px;
     background-color: #c9a968;
     padding: 18px 8px 5px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    border-radius: 20px;
 }
 
-.card h3 {
+.card h4 {
     font-size: 16px;
     font-weight: normal;
     text-align: left;
@@ -271,7 +272,7 @@ body {
 }
 
 .card p {
-    font-size: 9px;
+    font-size: 10px;
     margin-top: 8px;
 }
 
@@ -284,8 +285,8 @@ body {
 }
 
 .card-bottom span {
-    color: #eee2c7;
-    font-size: 8px;
+    color: green;
+    font-size: 12px;
 }
 
 .card-bottom button {
@@ -294,6 +295,11 @@ body {
     background-color: #eee;
     padding: 2px 4px;
     cursor: pointer;
+}
+
+.qaz_img{
+    width: 110px;
+    height: auto;
 }
 
 /* Подвал */
