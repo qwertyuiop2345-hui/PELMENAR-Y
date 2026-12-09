@@ -11,7 +11,7 @@
         <div class="logo">
             <img src="img/image 20992.png">
             
-            <button class="radio-button">
+            <button class="radio-button" onclick="window.open('https://www.youtube.com/watch?v=nrLoRrEsNAE', '_blank')">
                 <span class="radio-text">радио бурмалда</span>
             </button>
             
@@ -32,98 +32,29 @@
             <h3>тут могла бути ваша реклама</h3>
         </section>
 
+
         <section class="pokypka">
+
             <div class="categories">
-                <a href="#">наша їжа</a>
-                <a href="#">соуси</a>
-                <a href="#">спецій</a>
+                <button class="category active" onclick="showCategory('food', this)">
+                    наша їжа
+                </button>
+
+                <button class="category" onclick="showCategory('sauces', this)">
+                    соуси
+                </button>
+
+                <button class="category" onclick="showCategory('spices', this)">
+                    спеції
+                </button>
             </div>
 
-        <div class="product-grid">
-            
-            <div class="card">
-                <h5>Класичні</h5>
-                <img src="img/пельмені зі свининою.jfif" alt="" class="qaz_img">
-                <p>Склад: свинина, яловичина, цибуля, сіль, перець, борошно, яйця.</p>
-                <div class="card-bottom">
-                    <span class="price">180₴</span>
-                    <button>вибрати</button>
-                </div>
+            <div class="product-grid" id="product-grid">
+                <!-- Сюда JavaScript добавит карточки -->
             </div>
 
-            <div class="card">
-                <h5>Курячі ніжні</h5>
-                <img src="img/dsadsad.jfif" alt="" class="qaz_img">
-                <p>Склад: куряче філе, цибуля, сіль, перець, борошно, яйця.</p>
-                <div class="card-bottom">
-                    <span>160₴</span>
-                    <button>вибрати</button>
-                </div>
-            </div>
-            
-            <div class="card">
-                <h5>М'ясне задоволення</h5>
-                <img src="img/пельмені зі мясом.jfif" alt="" class="qaz_img">
-                <p>Склад: яловичина, цибуля, часник, сіль, перець, борошно, яйця.</p>
-                <div class="card-bottom">
-                    <span>210₴</span>
-                    <button>вибрати</button>
-                </div>
-            </div>
-
-            <div class="card">
-                <h5>Сирні</h5>
-                <img src="img/edaiudhuiawhduawhd.jfif" alt="" class="qaz_img">
-                <p>Склад: кисломолочний сир, яйця, сіль, борошно.</p>
-                <div class="card-bottom">
-                    <span>170₴</span>
-                    <button>вибрати</button>
-                </div>
-            </div>
-
-            <div class="card">
-                <h5>Зі щукою та салом</h5>
-                <img src="img/зі щукою та салом.jfif" alt="" class="qaz_img">
-                <p>Склад: філе щуки, свіже свиняче сало, пшеничне борошно, яйця, вода, ріпчаста цибуля, сіль.</p>
-                <div class="card-bottom">
-                    <span>240₴</span>
-                    <button>вибрати</button>
-                </div>
-            </div>
-
-            <div class="card">
-                <h5>Солодкі «пельмені» з вишнею та шоколадом</h5>
-                <img src="img/Солодкі «пельмені» з вишнею та шоколадом.jfif" alt="" class="qaz_img">
-                <p>Склад:вишня (свіжа або заморожена), чорний або молочний шоколад.</p>
-                <div class="card-bottom">
-                    <span>220₴</span>
-                    <button>вибрати</button>
-                </div>
-            </div>
-
-            <div class="card">
-                <h5>Гьодза-стайл</h5>
-                <img src="img/edaiudhuiawhduawhd.jfif" alt="" class="qaz_img">
-                <p>Склад: Свинячий фарш, Пекінська капуста, Зелена цибуля, Часник, Імбир, Соєвий соус, Рослинна олія.</p>
-                <div class="card-bottom">
-                    <span>230₴</span>
-                    <button>вибрати</button>
-                </div>
-            </div>
-
-            <div class="card">
-                <h3>Мічин Манду</h3>
-                <img src="img/oajdoiawdjaisnhdw.jfif" alt="" class="qaz_img">
-                <p>Склад: Пшеничне борошно, Свинина або курятина, Капуста, Зелена цибуля, Часник, Соєвий соус і спеції.</p>
-                <div class="card-bottom">
-                    <span>195₴</span>
-                    <button>вибрати</button>
-                </div>
-            </div>
-
-
-        </div>
         </section>
+
     </main>
 
     <footer class="footer">
@@ -148,6 +79,8 @@
     </div>
     </footer>
 
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
